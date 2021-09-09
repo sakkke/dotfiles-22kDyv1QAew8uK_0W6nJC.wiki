@@ -1,6 +1,6 @@
 # ~/.config/nvim/lua/init_local.lua
 
 ```lua
--- To disable transparent background
-vim.cmd [[autocmd VimEnter * TransparentDisable]]
+-- To enable transparent background
+vim.cmd [[packadd vim-transparent]]
 ```
